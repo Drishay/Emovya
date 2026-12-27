@@ -98,3 +98,38 @@ Check the browser console and terminal for runtime errors. A successful build ve
 5. Replace keyword matching with real model inference only after model selection and evaluation.
 6. Connect authentication and reflection persistence only after backend security is implemented.
 7. Keep demo mode visually distinct until real services are connected.
+
+
+## UI revision — December 2026
+
+The frontend has been revised in response to the design review.
+
+### Visual system
+- Increased contrast in typography, navigation, buttons, borders and supporting text.
+- Strengthened the sage-green palette and emotion-family colors.
+- Tightened interior-page vertical rhythm and improved card definition.
+- Added clearer active navigation styling.
+
+### Learning Hub
+- The wheel now presents eight emotion families inspired by Plutchik's emotion wheel: Joy, Trust, Fear, Surprise, Sadness, Disgust, Anger and Anticipation.
+- The wheel includes three intensity controls (Milder, Core, Intense), clickable emotion-family labels and a rotation slider.
+- Selecting a family updates the accompanying description, possible triggers, bodily signals, related emotions and general response ideas.
+- The learning topics now use native expandable disclosure sections. Multiple sections can remain open simultaneously.
+- The topic search and category filters remain available.
+
+**Model note:** This is a simplified educational adaptation inspired by Plutchik's model, not a clinical instrument or an exact reproduction of every emotion taxonomy. The intensity labels are illustrative and should not be interpreted as measured emotional intensity.
+
+### Emotion AI
+- The main writing experience is now full-width; the separate prompt/information sidebar has been removed.
+- The explanatory reassurance is included in the page introduction and responsible-use text.
+
+### Account and reflections navigation
+- Reflections have been removed from the public primary navigation.
+- A profile menu appears in the header after simulated sign-in and contains Profile, My Reflections and Log out.
+- The profile page links to the reflections page.
+- Saving a result prompts a signed-out visitor to log in.
+- The login flow currently simulates a signed-in session in React. It does not authenticate a real user, protect data, or persist across reloads. Backend authentication and authorization remain required before release.
+
+### Active navigation
+- The current top-level page is visually highlighted.
+- The Result page highlights Emotion AI because it is part of that flow.
