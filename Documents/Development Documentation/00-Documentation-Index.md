@@ -2,6 +2,8 @@
 
 This folder contains the working product and engineering reference for Emovya. The original **Project Brief.docx** remains the source for the full initial product concept and monetization vision. These documents organize that brief into practical references for ongoing design and development.
 
+- [Frontend implementation and UI revision notes](07-Frontend-Implementation.md) — current frontend pages, interactive behavior, demo limitations, verification checklist and latest design changes.
+
 ## Document map
 
 | Document | Purpose |
